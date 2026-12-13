@@ -1,0 +1,14 @@
+npm notice run knolopack@1.0.0 npx
+npm notice run 'knolo' receipt verify pub/export/rail.receipt.json --pack pub/.knolo/box/skills.v5
+{
+  "ok": true,
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "receiptId": "qr_970fb370fabc419987b6e308",
+  "byteSha256": "b2fecbbc829e486921c436f4eb4caddb00c066ba26f720a94bee3ea46646e297",
+  "stateRoot": "sha256-ea08e32b30fb0ba2265a722efea1edf300ab7c2571742f7759317d0b616f51eb",
+  "principal": "box:reader",
+  "redactedCaller": false,
+  "integrity": "record-and-replay",
+  "decision": "allow"
+}
